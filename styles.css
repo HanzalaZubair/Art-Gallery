@@ -1,0 +1,198 @@
+*{
+    margin: 0;  padding: 0;     box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+ }
+header {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 20px 0 0px 0px;
+}
+header p {
+    font-size: 16px;
+}
+
+/* NAVBAR  */
+.navbar{
+    display: flex;  background-color: black;    color: white; font-size: 20px;  line-height: 50px;
+}
+.list{
+    display: flex;  list-style: none;   
+}
+.list li a{
+    padding: 0px 10px;  color: white;   text-decoration: none;  display: inline-block;
+    transition-property: all;   transition-duration: 1s;        transition-timing-function: ease;   transition-delay: 0s;
+}
+.list li a:hover{
+    background-color: red;  cursor: pointer;    transform: scale(1.1);  border-radius: 8px;
+}
+.logo{
+    width: 30%; padding: 0px 30px;
+}
+.btn{
+    padding: 2px 5px;  
+}
+.btn:hover{
+    cursor: pointer;    transform: scale(1.2);
+}
+/* Gallery */
+.sec_h1{
+    text-align: center; margin: 10px 0px;    text-decoration: underline red 4px; text-underline-offset: 8px;
+}
+
+.gallery{
+    border: 3px solid black;  border-radius: 9px; width: 80%; margin: 10px auto;
+}
+.gallery .images{
+    display: flex;   flex-wrap: wrap;    gap: 20px;   justify-content: center;  margin: 10px 10px;
+}
+.gallery .images figure {
+    flex: 1 1 300px;      min-width: 250px;      max-width: 350px;            border: 2px solid black;
+    transition: transform 1s ease 0s;
+}
+.gallery .images figure:hover{
+    transform: scale(1.1);      cursor: pointer;
+}   
+
+.gallery figure img{
+    width: 100%;   height: 300px;  
+}
+.gallery .images figure figcaption{
+   text-align: center; color: white;       background-color: black;    font-size: 18px;
+}
+
+/* about section */
+
+.aboutsec{
+    width: 80%; margin: 10px auto;    border-radius: 8px; border: 3px solid black; 
+}
+.aboutus{
+    padding: 5px 30px;  display: flex; justify-content: space-between;
+}
+.aboutus .about{
+    width: 60%; padding: 5px 10px;
+}
+.aboutus .aboutpic img{
+    width: 300px;  
+}
+
+/* feedback */
+.feedback{
+    width: 50%;     margin: 0px auto;   border: 3px solid black;    background-color: black;    color: white;   font-size: 18px;    border-radius: 10px;
+}
+.formm{
+    padding: 10px 30px;  display: flex;
+}
+.feedback .form{
+   width: 70%;
+}
+.feedback .formm .feedpic{
+    width: 30%;    display: flex;   vertical-align: middle;
+}
+.feedback .formm .feedpic img{
+    width: 200px;   height: 200px;
+}
+form input{
+    font-size: 14px;    padding: 2px 5px;
+}
+form textarea{
+    width: 90%;
+}
+form button{
+    display: block; margin: 10px auto;  padding: 5px 30px;  border-radius: 6px;     font-weight: bolder;    font-size: 20px;
+}
+
+
+/* Common properties for Sign In and Sign Up */
+.sign {
+    width: 50%;     margin: 10px auto;  border: 2px solid black;    border-radius: 10px;
+    background-color: black;    color: white;   display: flex;  flex-direction: column;     align-items: center;
+}
+.sign form{
+    width: 100%;
+}
+.sign input {
+    background-color: transparent;  color: white;    border: 2px solid white;   width: 80%;
+    font-size: 16px;    padding: 5px 10px;  margin: 5px 0;  border-radius: 5px;
+}
+
+.sign button {
+    margin: 10px auto;    padding: 5px 40px;    border-radius: 5px;
+    font-weight: bolder;    font-size: 20px;    cursor: pointer;   transition: background-color 1s ease 0s;
+}
+
+.sign span {
+    margin-top: 10px;    display: block;
+}
+
+.sign span a {
+    color: red;  text-decoration: none;
+}
+.sign{
+    text-align: center;
+}
+.sign button:hover{
+    background-color: green;
+    color: white;
+}
+
+/* footer */
+footer{ 
+    background-color: black;    color: white;   font-size: 18px;    line-height: 30px;  display: flex;  justify-content: space-around;
+}
+footer span{
+    padding: 5px 10px;
+}
+footer span:hover{
+    background-color: red;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    .list {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+    .list li {
+        margin: 5px 0;
+    }
+
+    /* Gallery */
+    .gallery .images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* About Us */
+    .aboutus {
+        flex-direction: column;
+        align-items: center;
+    }
+    .aboutus .aboutpic img {
+        width: 80%;
+        margin-top: 10px;
+    }
+
+    /* Feedback & Sign In forms */
+    .formm, .signin {
+        flex-direction: column;
+        width: 90%;
+        margin: 10px auto;
+    }
+    .feedback .formm .feedpic, .formm .form {
+        width: 100%;
+    }
+    .signin input {
+        width: 90%;
+    }
+    /* Footer */
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}

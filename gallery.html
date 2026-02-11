@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <title>Art Gallery</title>
+
+</head>
+<body>
+   
+    <header id="header">
+    <h1>Hanzala Art Gallery</h1>
+    <p>Where Creativity Meets Expression</p>
+    </header>
+
+   <main>
+    <nav class="navbar">
+        <h1 class="logo">Hanzala</h1>
+        <ul class="list">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#signin">Sign In</a></li>
+            <li><a href="#signup">Sign Up</a></li>
+        </ul>
+        <div class="searchbar" style="line-height: 50px; margin-left: 10px;">
+        <span class="search"><input type="text" style="padding: 2px 5px; font-size: 14px;"></span>
+        <span> <button class="btn"><i class="fa fa-search"></i></button> </span>
+        </div>
+
+    </nav>
+
+
+    <section class="gallery" id="gallery">
+        <h1 class="sec_h1">Gallery</h1>
+
+        <div class="images">
+            <figure>    <img src="/boy1.jpg" alt="">  <figcaption>Boy</figcaption>   </figure>
+            <figure>    <img src="/boy2.jpg" alt="">  <figcaption>Boy</figcaption>  </figure>
+            <figure>   <img src="/monalisa.webp" alt=""> <figcaption>Monalisa</figcaption> </figure>
+            <figure>    <img src="/pic4.jpg" alt="">  <figcaption>A Couple</figcaption>   </figure>
+            <figure>    <img src="/pic5.jpg" alt="">  <figcaption>Friends</figcaption>  </figure>
+            <figure>   <img src="/Pic6.jpg" alt=""> <figcaption>Aesthetic Girl</figcaption> </figure>
+        </div>
+
+    </section>
+
+    <section class="aboutsec" id="about">
+        <article>
+        <h1 class="sec_h1">About Us</h1>
+
+        <div class="aboutus">
+
+            <div class="about">
+                <p> <span style="font-size: 20px;   font-weight: bold;">Welcome to Hanzala Art Gallery,</span>  a space where creativity meets expression. Our gallery is dedicated to celebrating art in all its forms, showcasing works from emerging and established artists alike. We believe that art has the power to inspire, connect, and tell stories beyond words</p>
+                <br>
+                <p>From classical paintings to contemporary pieces, our collection reflects diverse styles, cultures, and perspectives. Each artwork is carefully selected to spark imagination and appreciation for artistic talent.</p>
+                <br>
+                <p>At Hanzala Art Gallery, we aim to create an inclusive environment for art lovers, collectors, and curious minds. Whether you are here to admire, learn, or find a piece that speaks to you, we invite you to explore, feel, and experience the beauty of art.</p>
+                <br>
+            </div>
+            <div class="aboutpic">
+                    <img src="./aboutus.webp" alt="">
+            </div>
+
+        </div>
+        </article>
+    </section>
+
+    <section class="feedback" id="feedback">
+        <h1 class="sec_h1">Feedback</h1>
+        <div class="formm">
+            <div class="form">
+                <form action="">
+                    <label for="">Enter your name</label>  <br> <input type="text" style="width: 60%;"> <br> <br>
+                    <label for="">Enter your email</label> <br>  <input type="text" style="width: 60%;">    <br> <br>
+                    <label for="">Enter the feedback / Message</label> <br> <textarea name="" id="" rows="5"   cols="80%"></textarea> <br>
+                    <button>Submit</button>
+                </form>
+            </div>
+            <div class="feedpic">
+                <img src="./feedback.jpg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="signin sign" id="signin">
+        <h1 class="sec_h1">Sign In</h1>
+        <form action="">    
+            <input type="text" placeholder="Enter your username / Email Address" required>
+            <input type="text" placeholder="Enter the password" required>
+            <button>Login</button>      
+            <span>Didn't have an account? click <a href="#signup">here</a> to sign up</span>
+        </form>
+    </section>
+    
+    <section class="signup sign" id="signup">
+        <h1 class="sec_h1">Sign Up</h1>
+        <form action="">
+            <input type="text" placeholder="Enter your full name" required>
+            <input type="email" placeholder="Enter your email" required>
+            <input type="password" placeholder="Enter your password" required>
+            <input type="password" placeholder="Confirm password" required>
+            <button type="submit">Register</button>
+            <span>Already have an account? <a href="#signin">Login here</a></span>
+        </form>
+    </section>
+
+    </main>
+    <footer>
+        <span><i class="fas fa-envelope"></i> hanzala@gmail.com</span>
+        <span><i class="fas fa-phone"></i> 0312-3456789</span>
+        <span><i class="fas fa-location-dot"></i> ABC Town, Islamabad</span>
+        <span><a href="" style="text-decoration: none; color: white;"><i class="fas fa-user"></i> Hanzala</a></span>
+    </footer>
+
+</body>
+</html>
